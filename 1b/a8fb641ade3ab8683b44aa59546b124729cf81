@@ -1,0 +1,21 @@
+embassy-nrf/CHANGELOG.md
+  s_b2cdbcf6ccb6f0::t_323d87fe5a3584 18
+embassy-nrf/src/uarte.rs
+  s_b2cdbcf6ccb6f0::t_323d87fe5a3584 26-34,64-77,85-128,572-580,582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1ba8fb641ade3ab8683b44aa59546b124729cf81",
+  "prompts": {},
+  "sessions": {
+    "s_b2cdbcf6ccb6f0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e3426b35-63cf-48a3-9bbb-e733403a884a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Joël Schulz-Andres <joel@systemscape.de>"
+    }
+  }
+}
